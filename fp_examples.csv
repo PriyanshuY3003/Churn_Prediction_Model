@@ -1,0 +1,11 @@
+customer_id,snapshot_date,city_tier,age_group,acquisition_channel,loyalty_tier,preferred_category,marketing_consent,recency_days,frequency_180d,monetary_180d,return_rate_180d,avg_discount_pct_180d,avg_rating_180d,category_diversity_180d,ticket_count_90d,negative_ticket_rate_90d,avg_resolution_hours_90d,days_since_signup,sessions_30d,product_views_30d,cart_adds_30d,wishlist_adds_30d,abandoned_carts_30d,email_opens_30d,campaign_clicks_30d,last_visit_days_ago,churn_next_60d,split,churn_prob,predicted_churn,actual_churn
+CUST02364,2025-09-30,Tier 1,25-34,Google Search,,Skin Care,No,153,2,1091.09,0.0,0.325,3.5,2,0,0.0,0.0,195,1,5,0,0,0,0,0,31,0,validation,0.94979197,1,0
+CUST00961,2025-09-30,Tier 2,35-44,Google Search,,Skin Care,No,151,2,1378.71,0.0,0.325,4.5,2,0,0.0,0.0,498,2,6,0,0,0,0,0,43,0,validation,0.93181276,1,0
+CUST01744,2025-09-30,Tier 2,25-34,Google Search,,Hair Care,No,111,1,1021.08,0.0,0.37,1.0,1,0,0.0,0.0,129,3,17,1,0,1,0,0,19,0,validation,0.8962612,1,0
+CUST02313,2025-09-30,Tier 1,35-44,Referral,Silver,Skin Care,Yes,171,1,583.08,0.0,0.36,5.0,1,0,0.0,0.0,213,3,9,1,1,1,0,0,30,0,validation,0.87150747,1,0
+CUST01864,2025-09-30,Tier 1,25-34,Google Search,,Fragrance,No,221,0,0.0,0.0,0.0,3.5,0,0,0.0,0.0,235,3,12,2,1,0,0,0,44,0,validation,0.8534688,1,0
+CUST00707,2025-09-30,Tier 2,45+,Marketplace,,Skin Care,No,189,0,0.0,0.0,0.0,3.5,0,0,0.0,0.0,414,10,53,4,2,3,0,0,19,0,validation,0.84635365,1,0
+CUST01592,2025-09-30,Tier 1,35-44,Instagram,Silver,Hair Care,Yes,117,1,500.86,0.0,0.21,4.0,1,0,0.0,0.0,142,8,45,4,0,2,3,0,26,0,validation,0.8339081,1,0
+CUST01461,2025-09-30,Tier 3,35-44,Google Search,Silver,Fragrance,No,107,2,1214.31,0.0,0.29,4.5,2,0,0.0,0.0,448,3,17,1,0,1,0,0,35,0,validation,0.80085397,1,0
+CUST00165,2025-09-30,Tier 2,18-24,Instagram,Gold,Skin Care,Yes,103,3,1825.77,0.0,0.31,4.67,1,0,0.0,0.0,249,2,8,0,0,0,0,0,15,0,validation,0.7855232,1,0
+CUST01104,2025-09-30,Tier 1,35-44,Influencer,,Baby Care,No,99,1,515.98,0.0,0.23,4.0,1,0,0.0,0.0,589,8,28,2,2,0,0,0,34,0,validation,0.7846982,1,0
